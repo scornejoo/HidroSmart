@@ -143,4 +143,4 @@ MVVM con una Activity principal y Fragments (`view`, `viewmodel`, `data`, `model
 </table>
 
 ## Autores
-Equipo H2H, IP Santo Tomás, 2026.
+Sebastián Cornejo - Luis Cataldo - Ítalo Sabattini - Nicolás Vázquez , IP Santo Tomás, 2026.
